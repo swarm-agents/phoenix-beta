@@ -40,8 +40,6 @@ Ask Claude in plain words. It calls the tools for you:
 
 The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Phoenix in your browser](#using-phoenix-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps. A revoked app is refused, even if it connects again, until you allow it.
 
-Seven older tool names still work for now, and each says which tool to use instead: `check_run` and `get_report` (now `get_run`), `export_thread` (now `get_thread`), `list_connections` (now `whoami`), `revoke_connection` and `allow_connection` (now `set_connection`), and `check_models` (now `plan_route`). They go in the next update of this guide.
-
 For example:
 
 > Use phoenix to estimate a run with a $3 budget, then start it on this question: ...
