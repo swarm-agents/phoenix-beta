@@ -1,8 +1,10 @@
-# Phoenix private beta: getting started
+# Initial AI private beta: getting started
 
-Phoenix researches a question with a team of AI agents and returns a report in which every claim quotes the source page it came from. In this beta you use Phoenix from Claude Code, the Claude desktop app or Grok, as a connector with thirteen tools. The steps below are for Claude Code; for the desktop app, see [Using Phoenix from the Claude desktop app](#using-phoenix-from-the-claude-desktop-app), and for Grok, [Using Phoenix from Grok](#using-phoenix-from-grok). Phoenix can also chat with one model at a time, from the connector or in your browser: see [Chat in threads](#chat-in-threads) and [Using Phoenix in your browser](#using-phoenix-in-your-browser).
+Initial AI researches a question with a team of AI agents and returns a report in which every claim quotes the source page it came from. In this beta you use Initial AI from Claude Code, the Claude desktop app or Grok, as a connector with thirteen tools. The steps below are for Claude Code; for the desktop app, see [Using Initial AI from the Claude desktop app](#using-initial-ai-from-the-claude-desktop-app), and for Grok, [Using Initial AI from Grok](#using-initial-ai-from-grok). Initial AI can also chat with one model at a time, from the connector or in your browser: see [Chat in threads](#chat-in-threads) and [Using Initial AI in your browser](#using-initial-ai-in-your-browser).
 
-You need Claude Code installed and signed in (or the Claude desktop app, or a Grok account), and an invitation from the Phoenix team.
+The connector is still named `phoenix` for now, so that is the name you type in the commands below and the name your assistant shows. Everything else says Initial AI.
+
+You need Claude Code installed and signed in (or the Claude desktop app, or a Grok account), and an invitation from the Initial AI team.
 
 ## 1. Add the connector
 
@@ -14,7 +16,7 @@ claude mcp add --transport http phoenix https://phoenix-staging-gzuqcv2lrq-ey.a.
 
 ## 2. Sign in
 
-Start Claude Code, type `/mcp`, choose `phoenix` and then authenticate. Your browser opens the Phoenix sign-in page; sign in there and return to Claude Code. `/mcp` then shows `phoenix` as connected, with the thirteen tools listed below.
+Start Claude Code, type `/mcp`, choose `phoenix` and then authenticate. Your browser opens the Initial AI sign-in page; sign in there and return to Claude Code. `/mcp` then shows `phoenix` as connected, with the thirteen tools listed below.
 
 ## 3. Get your beta credits
 
@@ -22,7 +24,7 @@ Ask Claude:
 
 > Use the phoenix whoami tool and show my account id.
 
-Send that account id to the Phoenix team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask for `whoami` again at any time to see your balance.
+Send that account id to the Initial AI team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask for `whoami` again at any time to see your balance.
 
 You can also buy credits yourself with `buy_credits`. Buying credits takes a real card payment through Stripe, and the credits are added as soon as Stripe confirms it.
 
@@ -38,7 +40,7 @@ Ask Claude in plain words. It calls the tools for you:
 | `get_run` | Shows a run's progress and spend so far, and the report once it's finished, short or full | No |
 | `buy_credits` | Returns a Stripe payment link for $10, $20 or $50 of credits; they're added once Stripe confirms the payment. It's a real card payment | Only if you pay |
 
-The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Phoenix in your browser](#using-phoenix-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps. A revoked app is refused, even if it connects again, until you allow it.
+The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Initial AI in your browser](#using-initial-ai-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps. A revoked app is refused, even if it connects again, until you allow it.
 
 For example:
 
@@ -46,39 +48,39 @@ For example:
 
 A run takes about 15 to 25 minutes. Ask Claude to check on it every few minutes, then ask for the short report, and the full one if you want every claim and its source.
 
-## Using Phoenix from the Claude desktop app
+## Using Initial AI from the Claude desktop app
 
-Phoenix also works as a custom connector in the Claude desktop app. The same steps work on claude.ai in a browser.
+Initial AI also works as a custom connector in the Claude desktop app. The same steps work on claude.ai in a browser.
 
 1. Open the connector settings and choose **Add custom connector**.
-2. Enter a name, such as `Phoenix`, and the MCP server URL: `https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp`. Choose **Continue**.
-3. The Phoenix sign-in page opens. If you already use Phoenix from Claude Code or Grok, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance.
+2. Enter a name, such as `phoenix`, and the MCP server URL: `https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp`. Choose **Continue**.
+3. The Initial AI sign-in page opens. If you already use Initial AI from Claude Code or Grok, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance.
 4. In a new chat, ask Claude:
 
-   > Use the Phoenix whoami tool and show my account id and balance.
+   > Use the phoenix whoami tool and show my account id and balance.
 
-   If your balance is zero, send the account id to the Phoenix team member who invited you, as in "3. Get your beta credits" above.
+   If your balance is zero, send the account id to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
 
 Each app you connect from is its own connection, on the same account and balance. Your monthly cap ($50 to start) counts everything you start, from every app; each connection also stops at its own $50 a month, so one leaked app can't use up your month. On a Claude Team or Enterprise plan, an owner may need to allow custom connectors first.
 
-## Using Phoenix from Grok
+## Using Initial AI from Grok
 
-Phoenix also works as a custom connector in Grok.
+Initial AI also works as a custom connector in Grok.
 
 1. Go to grok.com/connectors, choose **New Connector**, then **Custom**.
 2. Enter the connector address: `https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp`
-3. Grok opens the Phoenix sign-in page. If you already use Phoenix from Claude Code, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance. New to Phoenix? Sign in with any of the options and keep using that one.
+3. Grok opens the Initial AI sign-in page. If you already use Initial AI from Claude Code, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance. New to Initial AI? Sign in with any of the options and keep using that one.
 4. Ask Grok:
 
    > Use the phoenix whoami tool and show my account id and balance.
 
-   If your balance is zero, send the account id to the Phoenix team member who invited you, as in "3. Get your beta credits" above.
+   If your balance is zero, send the account id to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
 
 On Grok Business or Enterprise, a team admin must add the connector before members can use it.
 
 ## Example questions
 
-Phoenix works best on questions with facts that can be checked against sources: numbers, dates, names, comparisons across several sources.
+Initial AI works best on questions with facts that can be checked against sources: numbers, dates, names, comparisons across several sources.
 
 - Which obligations of the EU AI Act apply to providers of general-purpose AI models, from which dates, and what are the maximum fines?
 - What capital requirements does MiCA set for crypto-asset service providers, by class of service, and which national regulators have published guidance on them?
@@ -88,7 +90,7 @@ Phoenix works best on questions with facts that can be checked against sources: 
 
 A budget of $3 to $5 suits most questions; a broader question can use up to the $10 per-run limit. The smallest budget a run accepts is $2.25: below that, a run cannot afford to check what it finds.
 
-Each run follows a fixed plan: one call splits your question into topics and questions, research agents search the web and quote what they find, an independent model checks each finding against its quote, findings that disagree are settled, and the report is written. Phoenix sizes each step from your budget and the time limit, and returns what it does not spend.
+Each run follows a fixed plan: one call splits your question into topics and questions, research agents search the web and quote what they find, an independent model checks each finding against its quote, findings that disagree are settled, and the report is written. Initial AI sizes each step from your budget and the time limit, and returns what it does not spend.
 
 ## What you'll see
 
@@ -117,11 +119,11 @@ Once a run has stopped, its stop reason says why, in one of these words:
 | finished: question answered | The agents checked enough claims to answer the question |
 | finished: budget used | The budget ran out |
 | finished: time limit reached | The run reached its time limit |
-| finished: maximum research rounds reached | Phoenix researched in rounds, up to 12 per run, and this run used all of them (only when Phoenix plans in rounds; today's runs follow a fixed plan) |
+| finished: maximum research rounds reached | Initial AI researched in rounds, up to 12 per run, and this run used all of them (only when Initial AI plans in rounds; today's runs follow a fixed plan) |
 | finished: no further research worth its cost | No research left was worth what it would cost |
 | finished: all planned research done | Every planned piece of research was done |
 | finished: interrupted before it was done | The run was interrupted by a problem on our side |
-| finished: the research planner failed twice; the report covers the work done | The step that plans the research failed twice; Phoenix wrote the report from what was already found |
+| finished: the research planner failed twice; the report covers the work done | The step that plans the research failed twice; Initial AI wrote the report from what was already found |
 | cancelled: the run did not start, so nothing was charged | The run could not be started |
 
 A run that stops on its budget also says:
@@ -132,7 +134,7 @@ The report starts with your question, the budget, the spend, the run time and ho
 
 ### How this research was done
 
-Every run keeps a step-by-step record of how Phoenix researched your question, built from the run's own records: what it planned, which agents it sent, what each agent found, what the independent check confirmed, which disagreements it found and how they were settled, and why it stopped. Each step has the minute it happened, counted from the start of the run.
+Every run keeps a step-by-step record of how Initial AI researched your question, built from the run's own records: what it planned, which agents it sent, what each agent found, what the independent check confirmed, which disagreements it found and how they were settled, and why it stopped. Each step has the minute it happened, counted from the start of the run.
 
 - While a run is going, `get_run` shows the latest few steps.
 - The short report sums up the process in a few lines.
@@ -143,7 +145,7 @@ Each step is one of these kinds:
 | Kind | What it records |
 |---|---|
 | `planned` | How the question was split into workstreams |
-| `decided` | Only when Phoenix plans in rounds, which today's runs do not. Each research round: what was known, how many important findings were verified, how many important questions were still open, the budget and time left, and how many proposed agents were sent and why the others were not, or why the research stopped |
+| `decided` | Only when Initial AI plans in rounds, which today's runs do not. Each research round: what was known, how many important findings were verified, how many important questions were still open, the budget and time left, and how many proposed agents were sent and why the others were not, or why the research stopped |
 | `sent` | An agent sent to work, with its search and its estimated cost |
 | `returned` | An agent finished: how many pages it read, how many findings it made with quotes, and how many quotes were dropped because they were not found word for word on the page |
 | `checked` | An independent model checked an agent's findings against their quotes |
@@ -153,7 +155,7 @@ Each step is one of these kinds:
 
 ## Templates
 
-Ask your assistant which AI models meet a set of rules, and it calls Phoenix's `plan_route` tool with an empty prompt. Phoenix keeps a catalogue of models and the hosts that run them, and checks them against one of five templates or rules you give:
+Ask your assistant which AI models meet a set of rules, and it calls Initial AI's `plan_route` tool with an empty prompt. Initial AI keeps a catalogue of models and the hosts that run them, and checks them against one of five templates or rules you give:
 
 - EU processing (`eu_processing`): Your requests are processed only inside the EU.
 - Confidential (`confidential`): The host neither trains on your data nor keeps it.
@@ -173,15 +175,15 @@ Before you send a chat message, you can see where it would go and what it would 
 
 > Use phoenix plan_route for this prompt, with replies of up to 2,000 tokens: ...
 
-Phoenix answers with three choices, each with the model, the host that would run it and the most the call could cost:
+Initial AI answers with three choices, each with the model, the host that would run it and the most the call could cost:
 
-- **Balanced**: the lowest price among the models Phoenix lists as top quality for this kind of task.
+- **Balanced**: the lowest price among the models Initial AI lists as top quality for this kind of task.
 - **Cheapest**: the lowest price that passes your rules.
 - **Private**: the cheapest host that neither trains on your data nor keeps it.
 
-Each price is the most the call can cost: every token of your prompt plus the longest reply you allow, rounded up to a whole cent. For each model left out, Phoenix says which rule left it out. It also lists every other model and host that passes, with the most each could cost, cheapest first, so you can choose one yourself. You can add a template or your own rules (see [Templates](#templates)).
+Each price is the most the call can cost: every token of your prompt plus the longest reply you allow, rounded up to a whole cent. For each model left out, Initial AI says which rule left it out. It also lists every other model and host that passes, with the most each could cost, cheapest first, so you can choose one yourself. You can add a template or your own rules (see [Templates](#templates)).
 
-`plan_route` is free. It calls no model and sends your prompt nowhere, and Phoenix neither stores nor logs the prompt. Given a thread, it prices your message as it would be sent in that thread, with the thread's recent messages.
+`plan_route` is free. It calls no model and sends your prompt nowhere, and Initial AI neither stores nor logs the prompt. Given a thread, it prices your message as it would be sent in that thread, with the thread's recent messages.
 
 ### Earlier messages in the price
 
@@ -189,7 +191,7 @@ In a thread, the plan says how many of the thread's earlier messages your messag
 
 ### Personal data
 
-Phoenix checks your prompt for personal data and reports the kinds it found and how many of each, never the words themselves. It looks for seven kinds: IBANs, card numbers, email addresses and phone numbers, found by fixed rules, and people's names, postal addresses and organisations, found by a small model that may miss some. If that model does not answer in time, the plan says names, postal addresses and organisations were not checked. In a thread, the check also counts what the earlier messages your message carries held, replies included. Phoenix does not change your message, and it can miss things.
+Initial AI checks your prompt for personal data and reports the kinds it found and how many of each, never the words themselves. It looks for seven kinds: IBANs, card numbers, email addresses and phone numbers, found by fixed rules, and people's names, postal addresses and organisations, found by a small model that may miss some. If that model does not answer in time, the plan says names, postal addresses and organisations were not checked. In a thread, the check also counts what the earlier messages your message carries held, replies included. Initial AI does not change your message, and it can miss things.
 
 What happens when personal data is found depends on your privacy policy, one of three:
 
@@ -197,7 +199,7 @@ What happens when personal data is found depends on your privacy policy, one of 
 - **Suggest Private** (`suggest`, the default): the plan shows what it found, recommends Private and lists it first. You can still send on another route.
 - **Always use Private** (`always`): when personal data is found, or names, postal addresses and organisations could not be checked, only routes that pass the Private rules can take the message. The plan marks every other route as not selectable and says why, and `send_message` refuses them. If no private route can take the message, it is not sent.
 
-Your policy applies to your messages in every thread, including threads other people own. You set it in the web app (see **Your policy** under [Using Phoenix in your browser](#using-phoenix-in-your-browser)); an assistant connected to your account follows it and cannot change it.
+Your policy applies to your messages in every thread, including threads other people own. You set it in the web app (see **Your policy** under [Using Initial AI in your browser](#using-initial-ai-in-your-browser)); an assistant connected to your account follows it and cannot change it.
 
 ### Alerts
 
@@ -205,7 +207,7 @@ Each plan also has `alert`: at most one thing worth telling you before you send,
 
 - **Personal data in earlier messages**: in a thread, earlier messages that your message would carry held personal data of a kind your policy counts, and the route you chose does not pass the Private rules. The alert says that route will receive those earlier messages too, and offers to stay on Private or send anyway.
 - **Private costs no more**: no personal data was found, and Private's "at most" is no higher than the route you chose. The alert shows both prices.
-- **An offer from your own choices**: under Suggest Private, if you followed the Private recommendation at least 9 of your last 10 times, Phoenix offers to always use Private; if you marked a kind as not personal data at least 8 times in 30 days, it offers to stop checking for that kind. It is only an offer: your policy changes only if you confirm it, in the web app. Ignoring it changes nothing.
+- **An offer from your own choices**: under Suggest Private, if you followed the Private recommendation at least 9 of your last 10 times, Initial AI offers to always use Private; if you marked a kind as not personal data at least 8 times in 30 days, it offers to stop checking for that kind. It is only an offer: your policy changes only if you confirm it, in the web app. Ignoring it changes nothing.
 
 An alert names kinds and counts only, never what was found. Each alert is given once: the first two once per thread, an offer once. Until then, every plan repeats it. When your assistant has shown you an alert and you send, it passes the alert's id with the message (`alerts_shown`), so you are not told again.
 
@@ -223,13 +225,13 @@ Chat sends your message to one model and returns its whole reply. It suits a qui
 
 How a message is charged:
 
-- **The route.** You choose one of the three routes `plan_route` shows: Balanced, Cheapest or Private. Or you choose another model and host from the list `plan_route` shows. Phoenix plans it again when the message is sent, so the model, the host and the price are for exactly what is sent; if the model you chose no longer passes or has no current price, the message is refused and nothing is charged.
+- **The route.** You choose one of the three routes `plan_route` shows: Balanced, Cheapest or Private. Or you choose another model and host from the list `plan_route` shows. Initial AI plans it again when the message is sent, so the model, the host and the price are for exactly what is sent; if the model you chose no longer passes or has no current price, the message is refused and nothing is charged.
 - **The hold.** Before the message is sent, the route's "at most" is held from your balance: every token sent plus the longest reply you allow (4,096 tokens unless you ask for another length, up to 8,192). A model that thinks before it answers is given at least 16,384 tokens, within its host's limit, and is held for that: `plan_route` shows the figure as the route's `max_tokens`.
 - **The charge.** When the reply is done, you are charged what the provider billed for it, rounded up to a whole cent, never more than the hold. So the smallest charge is $0.01, even for a reply the provider billed at a fraction of a cent. The rest of the hold returns to your balance.
 - **Holding a message to the price you saw.** Pass `up_to_cents` to `send_message` with the route's `worst_case_cents` from `plan_route` (for a longer reply, the figure under `longer`). If the message would now cost more, nothing is sent, stored or held, and the answer says `price_rose` with the new price in `now_cents`: send again with that figure. Leave it out and the message is priced when it's sent, as before.
-- **Not personal data.** If Phoenix flagged something that is not personal data, you can say so when you send: `not_personal_data` for the whole message, or `not_personal_data_kinds` for only some kinds (any of `iban`, `card`, `email`, `phone`, `name`, `address`, `organisation`). Phoenix records the kinds you marked with the message, never the words, for that message only; your policy is unchanged. Under Always use Private a mark is ignored.
+- **Not personal data.** If Initial AI flagged something that is not personal data, you can say so when you send: `not_personal_data` for the whole message, or `not_personal_data_kinds` for only some kinds (any of `iban`, `card`, `email`, `phone`, `name`, `address`, `organisation`). Initial AI records the kinds you marked with the message, never the words, for that message only; your policy is unchanged. Under Always use Private a mark is ignored.
 - **Alerts you were shown.** `alerts_shown` lists the ids of the plan's alerts you saw before sending, so they are recorded and not given again (see [Alerts](#alerts)).
-- **When your credits run out.** If you have too little credit for a message, `plan_route` says whether a free model is offered. Then `send_message` with `free` set to true sends the message on a free model, and Swarm pays for it: the proof says so and charges you $0.00. You get up to 30 free messages a day, and the free model is for chat only: replies are capped at 2,048 tokens, and no files or images are sent. If a send was refused for lack of credit, pass its `prompt_id` with `free` set to true and no content, to send that same message on the free model without typing it again. Free models are off when you still have credit for the message, and when Swarm's free allowance for the month is used up.
+- **When your credits run out.** If you have too little credit for a message, `plan_route` says whether a free model is offered. Then `send_message` with `free` set to true sends the message on a free model, and Initial pays for it: the proof says so and charges you $0.00. You get up to 30 free messages a day, and the free model is for chat only: replies are capped at 2,048 tokens, and no files or images are sent. If a send was refused for lack of credit, pass its `prompt_id` with `free` set to true and no content, to send that same message on the free model without typing it again. Free models are off when you still have credit for the message, and when Initial's free allowance for the month is used up.
 - **The proof.** Every reply has a proof: the model, the host that ran it, what was held and what was charged.
 - **A cost not known yet.** If a reply's cost is not known yet (for example, the reply was cut off or the provider answered with an error), its whole hold stays held until the cost arrives. If it has not arrived after 7 days, the hold is charged, and the proof says so. If the provider could not be reached, nothing is charged.
 - **Continuing a thread.** The model sees the thread's recent messages as well as your new one, and the price covers the whole conversation sent, not only the new message. So each message in a long thread costs more than the first. In a very long thread, the oldest messages are left out. `plan_route` shows how many earlier messages are carried and their share of each price (see [Earlier messages in the price](#earlier-messages-in-the-price)).
@@ -248,43 +250,43 @@ Ask your assistant, for example:
 
 ## Exporting a thread
 
-You can save a thread as a file to keep or share outside Phoenix. In the web app, open the thread's menu and choose **Export**, then **Markdown** (a .md file) or **PDF** (Phoenix opens a print view; in the print window, choose Save as PDF). From the connector, ask your assistant to use `get_thread` with `format` set to `markdown`.
+You can save a thread as a file to keep or share outside Initial AI. In the web app, open the thread's menu and choose **Export**, then **Markdown** (a .md file) or **PDF** (Initial AI opens a print view; in the print window, choose Save as PDF). From the connector, ask your assistant to use `get_thread` with `format` set to `markdown`.
 
 - **What it holds.** The title, each message with who wrote it and when, and every answer, with partial answers marked. Attached files and images are listed by name only. Exporting costs nothing.
 - **Receipts, optional.** Under each answer, its model, host, estimate and charge, and the thread's total at the end. They are on by default; turn **Include receipts** off for a plain copy (`receipts` set to false in the connector).
 - **Earlier versions, optional.** By default the file follows the thread as it continues. Turn on **Include earlier versions** to add messages you edited, marked Earlier version (`versions` set to `all` in the connector).
 - **Who can export.** Anyone who can read the thread, including one shared with you.
-- **A copy leaves Phoenix.** If the thread has messages with personal data, your privacy policy and your workspace's rules no longer apply to the file.
+- **A copy leaves Initial AI.** If the thread has messages with personal data, your privacy policy and your workspace's rules no longer apply to the file.
 
-## Using Phoenix in your browser
+## Using Initial AI in your browser
 
-Phoenix also has a web app for chat: https://phoenix.swarm.app/app/
+Initial AI also has a web app for chat: https://phoenix.swarm.app/app/
 
 - **Sign in.** Choose **Continue**, then sign in with Google or with a six-digit code sent to your email. Use the same email address as the account you use for the connector: a sign-in belongs to the email address, not the method, so Google and an emailed code reach the same login and you see the same balance. A different address starts a new one with a zero balance. You stay signed in when you reload the page, open a link to a thread, or come back from paying. You're signed out after 12 hours without using the web app, after 7 days in any case, or when you choose **Sign out** in the side bar.
 - **The tab icon.** The browser tab shows a `>_`. While a reply is being written it becomes a `>` with a small spinner. If a reply finishes while you are on another tab, the `>_` blinks and the tab's title starts with (•) until you come back to it. If your system is set to reduce motion, the spinner and the blinking stop: you see a still `>\` while a reply is written, and a still `>_` with the (•) when one is waiting. The icon follows your system's light or dark setting.
 - **Home.** Type your prompt. Under it, the **Run plan** shows the three routes, each with its price, model and host. It appears once your prompt is complete (a few words, not ending mid-phrase) and you pause typing, and updates as you change it. It also says whether your prompt holds personal data, as kinds and counts; when it does ("personal data found"), what happens follows your policy (see **Your policy** below): under Suggest Private, the default, Private is preselected. You can mark a kind **Not personal data**, for this message only; your policy is unchanged. The plan's alert, when there is one (see [Alerts](#alerts)), shows in the composer; sending after it, or dismissing it, records it, so it is not shown again. Balanced is selected unless Private is recommended; choose a route and press **Run**. In the web app, a route's "at most" is called the estimate, and the plan says so: "the charge never exceeds the estimate". The reply opens in a new thread.
-- **Thread.** Your messages and the replies, oldest first. Under each reply, a line shows what was estimated and what was charged. Choose **proof** on that line, or **Proof** at the top, to open the Proof panel: each reply's model, host, status, estimate and charge, and the thread totals (**Charged**, **Estimated** and **Models**). Proof lists every attempt, including ones that failed, so the rows add up to the totals. When the model changes between replies, a handoff line marks it. To continue the thread, type in the box at the bottom; its run plan prices your message with the thread. Beside the model, a line such as "includes 6 earlier messages (≤ $0.31)" says how many earlier messages your message carries and the most they add to the price, which already includes them. It is shown once there, not repeated on each route under **Other models**. After the first reply, Phoenix gives a new thread a short title that says what you asked, at no charge to you. To rename a thread you own, click its title at the top, type the new name and press Enter (Esc keeps the old one); Phoenix keeps the name you choose and never replaces it.
+- **Thread.** Your messages and the replies, oldest first. Under each reply, a line shows what was estimated and what was charged. Choose **proof** on that line, or **Proof** at the top, to open the Proof panel: each reply's model, host, status, estimate and charge, and the thread totals (**Charged**, **Estimated** and **Models**). Proof lists every attempt, including ones that failed, so the rows add up to the totals. When the model changes between replies, a handoff line marks it. To continue the thread, type in the box at the bottom; its run plan prices your message with the thread. Beside the model, a line such as "includes 6 earlier messages (≤ $0.31)" says how many earlier messages your message carries and the most they add to the price, which already includes them. It is shown once there, not repeated on each route under **Other models**. After the first reply, Initial AI gives a new thread a short title that says what you asked, at no charge to you. To rename a thread you own, click its title at the top, type the new name and press Enter (Esc keeps the old one); Initial AI keeps the name you choose and never replaces it.
 - **Threads list.** **Recent** in the side bar lists your threads with the last model, the cost and when each was updated; you can start a thread from the box at the top of Recent. **Search threads** covers titles and messages, yours and the replies, in your threads and threads shared with you. It shows one row per thread, newest match first, with a short piece of the matching message and who wrote it; a shared thread says who shared it. Search is in the web app only. A cost not known yet is marked.
 - **Billing and credits.** Open it from your balance at the top or your name in the side bar: your balance, what you've spent this month against your monthly cap (every research run and reply you started, from any app), the per-run cap, and spend by member. **Add credits** (also at the top of Home) pays through Stripe's own page, and you come back to Billing with the credits added. It's a real card payment; Stripe may show and charge it in your own currency, and the credits are the dollar amount you chose. As the workspace's owner you can change your monthly cap; runs and replies stop at it, and it resets on the 1st (UTC).
 - **Sharing a thread.** In a thread you started, choose **Share** and start typing a name or an email address. In a team workspace, its members are listed first; a full email address of someone outside the workspace shows as a guest. Pick a person and they're added at once, as **Can comment**. Each person has one of two roles: **Can comment** reads the whole thread, including earlier prompts, and can comment on it, but can't prompt; **Can contribute** can prompt too. To change a role, or to remove someone, open the menu beside their name (**Remove access** ends their access at once). Everyone you add gets an email from noreply@mg.swarm.app with a link to the thread; a guest must sign in with that email address to open it. A thread can be shared with up to 10 guests, and you can share with up to 20 guests a day; members of your workspace don't count towards either. Only the person who started a thread, or a workspace owner who can open it, can share it. Under **General access**, **Anyone with the link** gives you a link to copy instead: anyone who signs in with it can join and contribute, until it expires (7 days), you choose **Reset link** (which makes a new link and turns the old one off) or you switch back to **Private**. Threads shared with you are under **Shared with me** in the threads list, with your role; the list updates by itself while it's open. To leave a thread, open the people at the top of it and choose **Leave thread**.
-- **Comments.** Select words in any prompt or reply and choose **Comment** beside them, or choose the comment icon under a message to comment on all of it. Comments open in a panel on the right (**Comments** at the top of the thread), and the words commented on stay highlighted. Everyone who can open the thread can comment and reply, guests included. Type @ to mention a member of the workspace. If they can't see the thread yet, Phoenix asks first: **Share and post** shares it with them as **Can comment** and sends the usual share email; **Post without sharing** keeps their name as plain text. Only people who can share the thread see **Share and post**. You can edit and delete your own comments, and the person who started the thread or a workspace owner can delete any; deleting the first comment removes its replies. **Resolve** folds a comment and removes its highlight, and **Reopen** brings both back. The panel updates by itself while it's open. Comments are never sent to a model and cost nothing.
+- **Comments.** Select words in any prompt or reply and choose **Comment** beside them, or choose the comment icon under a message to comment on all of it. Comments open in a panel on the right (**Comments** at the top of the thread), and the words commented on stay highlighted. Everyone who can open the thread can comment and reply, guests included. Type @ to mention a member of the workspace. If they can't see the thread yet, Initial AI asks first: **Share and post** shares it with them as **Can comment** and sends the usual share email; **Post without sharing** keeps their name as plain text. Only people who can share the thread see **Share and post**. You can edit and delete your own comments, and the person who started the thread or a workspace owner can delete any; deleting the first comment removes its replies. **Resolve** folds a comment and removes its highlight, and **Reopen** brings both back. The panel updates by itself while it's open. Comments are never sent to a model and cost nothing.
 - **Sharing a private project.** In a team workspace, anyone in a private project who can contribute can choose **Share** on the project to add other members of the workspace, with the same two roles. They can open every thread in the project, now and later, and the project appears in their side bar. Projects are shared with members only: to share with someone outside the workspace, share a thread instead. A public project needs no sharing, as everyone in the workspace can already open it. Opening a thread in a public project you haven't joined shows Join beside the project's name; it adds the project to your sidebar.
 - **Who pays in a shared thread.** Only people who can contribute pay, each for their own prompts, never the person who shared it. A member of the workspace pays from their own allowance there, as for their other prompts in it. A guest pays from their own balance, never the workspace's, so a guest needs credits of their own to prompt: with a zero balance they can read the thread, but their prompts are refused until they add credits. Each person sees what they were charged on their own replies; the others in the thread don't see who paid.
 - **Allowances and sponsoring, in a team workspace.** There, your prompts are paid from the workspace's credits, up to your monthly allowance, which owners and admins set in **Members**. It resets on the 1st (UTC) and is your only monthly limit there; the $10 per-message limit still applies. The line under the prompt box shows what you have left. When your allowance is used up, the workspace's credits are too low, or it has reached its monthly ceiling, the message isn't sent and a bar says which. **Sponsor with personal credits** pays for all of that message from your own wallet (your personal workspace's credits), and for your later messages in that thread too, until the workspace can pay again or the month ends. Only you see "paid from your wallet" on those replies.
 - **Spend alerts.** Owners and admins find two switches under **Caps and alerts** in Billing, both on to start: one for when a member has spent 80 % of their allowance (in your personal workspace, 80 % of your monthly cap), one for when the workspace's credits drop under $25. Each alert comes once: the allowance one once a month per person, the credits one each time the credits drop under $25 again after being topped up. It shows over the prompt box for the workspace's owners and admins (in your personal workspace, for you) until they close it or it's no longer true, and they also get an email from noreply@mg.swarm.app with the figures only, no names. The email's link opens Billing or Members for owners and admins of that workspace, and nothing for anyone else. Switching an alert off stops it for every owner and admin.
-- **Attach documents.** Choose the paperclip at the start of the prompt box, or drop files on it, to add PDF, Word (.docx), Excel (.xlsx), CSV or text files, or PNG, JPEG and WebP images, to a prompt: up to 5 files, 10 MB each. Every route's price includes the files' text, and a route that can't take that much is greyed out. Follow-up messages in the thread carry the files too. Swarm checks the text for personal data under your policy, keeps only the text it read, never the file, and deletes it with the thread. Scanned PDFs can't be read yet. An image goes to a model that can read images (others are dimmed) and the price includes it. Swarm can't check an image for personal data, so web search is off for that message, and under Always use Private it goes only to Private routes. You can send an image or a document with no words of your own. In Claude Code, `attach_file` does the same, and you pass the file id it returns to `send_message`.
-- **Pick a model, and try another.** Open the model menu before you type to pick a model or route, or leave it on Auto, which stays at the top of the menu. Swarm keeps your pick. Under any reply, press the model icon to ask another model the same prompt: it is a new call, priced and held like any message, and the first answer stays. Answers to the same prompt sit side by side as tabs, and follow-ups continue from the answer you're looking at.
-- **"Usually" beside "up to".** Next to the model in the prompt box, and on **Continue** and **Try again with a longer reply**, a price can read "up to $0.12 · usually $0.03". "Up to" is the most the message can cost, the amount held; "usually" is what similar replies on that model were charged in the last 30 days, and is a guide, not the price. You are never charged more than "up to". Phoenix shows "usually" only when it has enough recent replies of the same kind (plain, web search or Continue, each counted on its own); otherwise it shows "up to" alone.
+- **Attach documents.** Choose the paperclip at the start of the prompt box, or drop files on it, to add PDF, Word (.docx), Excel (.xlsx), CSV or text files, or PNG, JPEG and WebP images, to a prompt: up to 5 files, 10 MB each. Every route's price includes the files' text, and a route that can't take that much is greyed out. Follow-up messages in the thread carry the files too. Initial checks the text for personal data under your policy, keeps only the text it read, never the file, and deletes it with the thread. Scanned PDFs can't be read yet. An image goes to a model that can read images (others are dimmed) and the price includes it. Initial can't check an image for personal data, so web search is off for that message, and under Always use Private it goes only to Private routes. You can send an image or a document with no words of your own. In Claude Code, `attach_file` does the same, and you pass the file id it returns to `send_message`.
+- **Pick a model, and try another.** Open the model menu before you type to pick a model or route, or leave it on Auto, which stays at the top of the menu. Initial keeps your pick. Under any reply, press the model icon to ask another model the same prompt: it is a new call, priced and held like any message, and the first answer stays. Answers to the same prompt sit side by side as tabs, and follow-ups continue from the answer you're looking at.
+- **"Usually" beside "up to".** Next to the model in the prompt box, and on **Continue** and **Try again with a longer reply**, a price can read "up to $0.12 · usually $0.03". "Up to" is the most the message can cost, the amount held; "usually" is what similar replies on that model were charged in the last 30 days, and is a guide, not the price. You are never charged more than "up to". Initial AI shows "usually" only when it has enough recent replies of the same kind (plain, web search or Continue, each counted on its own); otherwise it shows "up to" alone.
 - **If the price goes up before you send.** Prices can change between when you see one and when you press **Send**. If the message would now cost more than the "up to" shown, nothing is sent and your words stay in the box. A line under it gives the new price, and the price beside the model shows it: check it and press **Send** again. The same goes for trying another model, editing a message, sponsoring a message and **Try again with a longer reply**.
 - **Edit a sent message.** Choose **Edit message** on one of your own messages. Your new version is sent as a new message beside the old one, priced and held like any message; the earlier version and its answers stay in the thread, marked Earlier version, and you can switch between versions. You can't edit a message while its reply is still being written, or once someone else has written after it.
 - **Stop a reply.** While a reply is being written, press **Stop** (or Esc). The part already written is kept, marked Stopped, and you are charged what the provider billed for it.
-- **A reply that stopped at its length limit.** Phoenix says so under it. Choose **Continue** and the same model carries on from where it stopped, joined to the same reply; what was written stays. The button shows the most it can cost first, and you pay what the provider bills; each part has its own line under the reply. A reply can be continued up to 4 times. If the price has gone up since it was shown, nothing is sent: check the new price and press **Continue** again. Before the first Continue you can also choose **Try again with a longer reply**, which sends the same prompt again from the start with a longer allowance.
-- **A reply that stopped early.** If a reply's connection drops, or the provider ends it for a reason other than finishing or its length limit (for example, its content filter), or answers with an error after writing some text, Phoenix keeps the part that arrived and says under it: "The reply stopped before it finished; this is the part that arrived." You are charged what the provider billed. Choose **Continue** and the same model carries on from where it stopped, exactly as for a reply at its length limit, or **Try again** to send the same prompt again from the start. Both show the most they can cost first. **Try again** is not offered once you have continued the reply, and **Continue** waits until the cost of the part that arrived is known.
+- **A reply that stopped at its length limit.** Initial AI says so under it. Choose **Continue** and the same model carries on from where it stopped, joined to the same reply; what was written stays. The button shows the most it can cost first, and you pay what the provider bills; each part has its own line under the reply. A reply can be continued up to 4 times. If the price has gone up since it was shown, nothing is sent: check the new price and press **Continue** again. Before the first Continue you can also choose **Try again with a longer reply**, which sends the same prompt again from the start with a longer allowance.
+- **A reply that stopped early.** If a reply's connection drops, or the provider ends it for a reason other than finishing or its length limit (for example, its content filter), or answers with an error after writing some text, Initial AI keeps the part that arrived and says under it: "The reply stopped before it finished; this is the part that arrived." You are charged what the provider billed. Choose **Continue** and the same model carries on from where it stopped, exactly as for a reply at its length limit, or **Try again** to send the same prompt again from the start. Both show the most they can cost first. **Try again** is not offered once you have continued the reply, and **Continue** waits until the cost of the part that arrived is known.
 - **When a host fails.** If a model's host is unavailable and nothing was charged, the reply carries on once on a comparable route, and a line under the answer says which one answered; if that route would cost more than was shown, nothing is sent until you confirm the new price.
-- **When your credits run out.** The prompt box offers **Switch to a free model**: one click sends your message on a free model. Swarm pays: up to 30 messages a day per person, chat only (no web search, files or images), and replies are capped. Later messages in that thread stay on the free model while you have no credit: the model button reads **Free**, and the line under the prompt box says how many free messages you have left today. Your privacy policy still applies, and the reply's line says "Paid by Swarm (free model)". Free models are off when the month's free allowance is used up.
-- **Web search.** A reply can search the web when the model needs current information. The price shown before you send allows for it, and the reply's receipt shows how many searches were made. Search isn't used on Private routes, for a message with images, or when personal data is found; the alert says so. The names of well-known public figures (heads of government, the best-known business leaders and a few others on Swarm's list) don't stop a search, and when search is off, the line under the prompt box says so and why.
+- **When your credits run out.** The prompt box offers **Switch to a free model**: one click sends your message on a free model. Initial pays: up to 30 messages a day per person, chat only (no web search, files or images), and replies are capped. Later messages in that thread stay on the free model while you have no credit: the model button reads **Free**, and the line under the prompt box says how many free messages you have left today. Your privacy policy still applies, and the reply's line says "Paid by Initial (free model)". Free models are off when the month's free allowance is used up.
+- **Web search.** A reply can search the web when the model needs current information. The price shown before you send allows for it, and the reply's receipt shows how many searches were made. Search isn't used on Private routes, for a message with images, or when personal data is found; the alert says so. The names of well-known public figures (heads of government, the best-known business leaders and a few others on Initial's list) don't stop a search, and when search is off, the line under the prompt box says so and why.
 - **Export.** Choose **Export** in a thread's menu to save it as Markdown or, through the print view, as PDF; see [Exporting a thread](#exporting-a-thread).
-- **Take one reply out.** **Copy** under a reply puts it on your clipboard as formatted text and as Markdown, so an editor that takes formatting keeps your tables, code and links; if your browser can't, it copies the Markdown as before. Images are copied as links, never as pictures. On a code block that is HTML, **Download .html** saves it as a file to open in your own browser; it runs there, not in Phoenix, and may load content from the web. **More** (the three dots) under a reply has **Print this answer**, which opens the print view with that one reply and the prompt it answered. Images appear in the print view as links, with their address written out.
+- **Take one reply out.** **Copy** under a reply puts it on your clipboard as formatted text and as Markdown, so an editor that takes formatting keeps your tables, code and links; if your browser can't, it copies the Markdown as before. Images are copied as links, never as pictures. On a code block that is HTML, **Download .html** saves it as a file to open in your own browser; it runs there, not in Initial AI, and may load content from the web. **More** (the three dots) under a reply has **Print this answer**, which opens the print view with that one reply and the prompt it answered. Images appear in the print view as links, with their address written out.
 - **Project instructions.** A project can have instructions, written once, like a style guide or a role for the model. Every message in its threads carries them, the price includes them, and Proof shows they were sent. Only the people who can edit the project's name and description can change them, from the project's card.
 - **Starting a thread in a project.** On a project's page, type in the box at the top ("New thread in" and the project's name) and send: the thread starts in that project.
 - **Settings.** Choose the workspace's name at the top of the side bar, or the gear beside your name at the bottom. The side bar becomes the settings list; **Back to app** at its top takes you back.
@@ -309,13 +311,13 @@ The web app is its own connection, on the same account, balance and monthly cap.
 
 - This is a beta. There is no uptime promise, and runs may fail.
 - A run that fails to start costs nothing. A run that stops early is charged only what it spent.
-- We keep your questions, reports, sources, chat threads and spend for the duration of the beta. Only the Phoenix team can read them, and we delete them on request.
+- We keep your questions, reports, sources, chat threads and spend for the duration of the beta. Only the Initial AI team can read them, and we delete them on request.
 - The $20 beta credit is free, has no cash value and expires when the beta ends.
 - Your question and the pages it leads to are processed by these providers: OpenRouter (which routes the model calls), Anthropic, Amazon Bedrock, Google, DeepInfra, CoreWeave and AtlasCloud (which run the models), Exa (search) and Firecrawl (page fetching). Default routing is not limited to EU regions.
-- In chat, your messages go through OpenRouter to the host the route you choose picks, which can be any host in Phoenix's model catalogue: a longer list than for research, including OpenAI, Azure, Mistral, Groq and others. Each reply's proof names its host.
+- In chat, your messages go through OpenRouter to the host the route you choose picks, which can be any host in Initial AI's model catalogue: a longer list than for research, including OpenAI, Azure, Mistral, Groq and others. Each reply's proof names its host.
 - The assistant you connect from (such as Claude Code, the Claude desktop app or Grok) also sees your questions and reports, under its own terms.
 - Your account, questions and reports are stored in Frankfurt (Neon, Google Cloud); sign-in is handled by WorkOS.
 
 ## Help
 
-Questions or problems: contact the Phoenix team member who invited you.
+Questions or problems: contact the Initial AI team member who invited you.
