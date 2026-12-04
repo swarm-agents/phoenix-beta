@@ -34,13 +34,13 @@ Ask Claude in plain words. It calls the tools for you:
 
 | Tool | What it does | Costs credits |
 |---|---|---|
-| `whoami` | Shows your account id, your balance, this connection's monthly limit and how much of it is left, your per-run limit, and the apps connected to your account | No |
+| `whoami` | Shows your account id, your balance, this connection's monthly limit and how much of it is left, your per-run limit, and the apps connected to your account, each by name with its workspace and when it was last used (apps you have revoked are left out unless you ask for them) | No |
 | `estimate_run` | Checks a budget against your balance and limits, and says whether a run would start | No |
 | `start_run` | Starts a run on your question with the budget you give, and returns a run id | Holds the budget |
 | `get_run` | Shows a run's progress and spend so far, and the report once it's finished, short or full | No |
 | `buy_credits` | Returns a Stripe payment link for $10, $20 or $50 of credits; they're added once Stripe confirms the payment. It's a real card payment | Only if you pay |
 
-The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Initial AI in your browser](#using-initial-ai-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps. A revoked app is refused, even if it connects again, until you allow it.
+The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Initial AI in your browser](#using-initial-ai-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps, each by name with the workspace it belongs to, whether it is yours, when it was made and when it was last used. Ask for `whoami` with `include_revoked` to see the revoked ones too. A revoked app is refused, even if it connects again, until you allow it.
 
 For example:
 
