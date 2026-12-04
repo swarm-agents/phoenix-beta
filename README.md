@@ -132,6 +132,8 @@ A run that stops on its budget also says:
 
 The report starts with your question, the budget, the spend, the run time and how many sources it quotes. If the budget left was too small to check some findings at their worst-case price, it also says how many checks were skipped; those findings are unchecked.
 
+If the research found something but none of its quotes appeared word for word on a page it fetched, it is not a finding. The header says how many there are, the full report lists them at the end under "Not backed by a quote", and the short report leaves them out of its findings and counts them under `no_quote`.
+
 ### How this research was done
 
 Every run keeps a step-by-step record of how Initial AI researched your question, built from the run's own records: what it planned, which agents it sent, what each agent found, what the independent check confirmed, which disagreements it found and how they were settled, and why it stopped. Each step has the minute it happened, counted from the start of the run.
