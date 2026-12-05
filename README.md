@@ -1,6 +1,6 @@
 # Initial AI private beta: getting started
 
-Initial AI researches a question with a team of AI agents and returns a report in which every claim quotes the source page it came from. In this beta you use Initial AI from Claude Code, the Claude desktop app or Grok, as a connector with thirteen tools. The steps below are for Claude Code; for the desktop app, see [Using Initial AI from the Claude desktop app](#using-initial-ai-from-the-claude-desktop-app), and for Grok, [Using Initial AI from Grok](#using-initial-ai-from-grok). Initial AI can also chat with one model at a time, from the connector or in your browser: see [Chat in threads](#chat-in-threads) and [Using Initial AI in your browser](#using-initial-ai-in-your-browser).
+Initial AI researches a question with a team of AI agents and returns a report in which every claim quotes the source page it came from. In this beta you use Initial AI from Claude Code, the Claude desktop app or Grok, as a connector with fourteen tools. The steps below are for Claude Code; for the desktop app, see [Using Initial AI from the Claude desktop app](#using-initial-ai-from-the-claude-desktop-app), and for Grok, [Using Initial AI from Grok](#using-initial-ai-from-grok). Initial AI can also chat with one model at a time, from the connector or in your browser: see [Chat in threads](#chat-in-threads) and [Using Initial AI in your browser](#using-initial-ai-in-your-browser).
 
 The connector is still named `phoenix` for now, so that is the name you type in the commands below and the name your assistant shows. Everything else says Initial AI.
 
@@ -16,7 +16,7 @@ claude mcp add --transport http phoenix https://phoenix-staging-gzuqcv2lrq-ey.a.
 
 ## 2. Sign in
 
-Start Claude Code, type `/mcp`, choose `phoenix` and then authenticate. Your browser opens the Initial AI sign-in page; sign in there and return to Claude Code. `/mcp` then shows `phoenix` as connected, with the thirteen tools listed below.
+Start Claude Code, type `/mcp`, choose `phoenix` and then authenticate. Your browser opens the Initial AI sign-in page; sign in there and return to Claude Code. `/mcp` then shows `phoenix` as connected, with the fourteen tools listed below.
 
 ## 3. Get your beta credits
 
@@ -39,6 +39,7 @@ Ask Claude in plain words. It calls the tools for you:
 | `start_run` | Starts a run on your question with the budget you give, and returns a run id | Holds the budget |
 | `get_run` | Shows a run's progress and spend so far, and the report once it's finished, short or full | No |
 | `buy_credits` | Returns a Stripe payment link for $10, $20 or $50 of credits; they're added once Stripe confirms the payment. It's a real card payment | Only if you pay |
+| `inbox` | Shows your Inbox: mentions, replies, comments on your threads and things shared with you, newest first, across all your workspaces, each with its workspace. Marks one item read, or all of them. It never shows what a comment says: open the thread for that | No |
 
 The other eight tools: `plan_route` (see [Plan where a prompt goes](#plan-where-a-prompt-goes), and [Templates](#templates) for checking models against rules), and `send_message`, `stop_reply`, `list_threads`, `get_thread` and `rename_thread`, for chat (see [Chat in threads](#chat-in-threads)). `get_thread` also saves a thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)). `attach_file` adds a PDF, Word, Excel, CSV or text file, or a PNG, JPEG or WebP image, to a prompt (see [Using Initial AI in your browser](#using-initial-ai-in-your-browser)). `set_connection` revokes an app connected to your account, or allows it again, for the account's owner; `whoami` lists the apps, each by name with the workspace it belongs to, whether it is yours, when it was made and when it was last used. Ask for `whoami` with `include_revoked` to see the revoked ones too. A revoked app is refused, even if it connects again, until you allow it.
 
@@ -231,6 +232,7 @@ Chat sends your message to one model and returns its whole reply. It suits a qui
 | `list_threads` | Lists your threads, newest first, with each one's last model and what its replies were charged, and what all your threads were charged this calendar month (UTC), with how many of this month's costs are not known yet | No |
 | `get_thread` | Shows a thread's messages, oldest first, each reply with its proof; with `format` set to `markdown`, returns the thread as a Markdown file (see [Exporting a thread](#exporting-a-thread)) | No |
 | `rename_thread` | Renames one of your threads (its owner only; a thread shared with you can't be renamed) | No |
+| `inbox` | Shows your Inbox (mentions, replies, comments on your threads and things shared with you, across all your workspaces) and marks one item or all of them read. It names the thread and who acted, never what a comment says | No |
 
 How a message is charged:
 
