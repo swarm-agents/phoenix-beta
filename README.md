@@ -312,6 +312,7 @@ The old address, phoenix.swarm.app, forwards there, links included. Sign in once
 - **Workspace privacy floor, in a team workspace.** Owners and admins can set a minimum for every message in the workspace, in **Settings**, then **Policy**, then **Workspace**: a route rule (for example EU processing) and a least strict mode for personal data. It applies from the next message. Members see "Set by your organisation" on their policy, routes outside the floor are greyed out, and a message sent under a floor names it in its Proof. Your own policy still applies in your other workspaces.
 - **Dark mode and phone.** The web app follows your device's light or dark setting, and works on a phone, where the Proof and Comments panels open from the bottom of the screen.
 - **When Initial AI is updated.** If a new version comes out while the page is open, a quiet line reads **Initial AI was updated · Reload**. Nothing reloads by itself, so a half-typed prompt is never lost; choose **Reload** when you're ready.
+- **Send feedback.** Open the account menu (your name at the bottom of the side bar) and choose **Send feedback**. Write what you noticed or what would help; you can add one screenshot or file, an image (PNG, JPEG or WebP) or a PDF, up to 10 MB. It goes to the Initial AI team with your email, the page you are on, your workspace and the app version. Your threads aren't included. If you close the form before sending, your text and file are kept until you reload the page.
 
 The web app is its own connection, on the same account, balance and monthly cap.
 
