@@ -24,7 +24,7 @@ Ask Claude:
 
 > Use the phoenix whoami tool and show my account id.
 
-Send that account id to the Initial AI team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask for `whoami` again at any time to see your balance.
+Send that account id to the Initial AI team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask for `whoami` again at any time to see your balance. Beta credits are free, at most $20 per person in total, and can't be refunded or paid out.
 
 You can also buy credits yourself with `buy_credits`. Buying credits takes a real card payment through Stripe, and the credits are added as soon as Stripe confirms it.
 
