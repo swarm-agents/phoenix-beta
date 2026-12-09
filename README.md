@@ -20,11 +20,7 @@ Start Claude Code, type `/mcp`, choose `phoenix` and then authenticate. Your bro
 
 ## 3. Get your beta credits
 
-Ask Claude:
-
-> Use the phoenix whoami tool and show my account id.
-
-Send that account id to the Initial AI team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask for `whoami` again at any time to see your balance.
+Send the email address you signed in with to the Initial AI team member who invited you. We add $20 of beta credits to your account. Until then, your account has a zero balance and runs are refused. Ask Claude to use the phoenix `whoami` tool at any time to see your balance. Beta credits are free, at most $20 per person in total, and can't be refunded or paid out.
 
 You can also buy credits yourself with `buy_credits`. Buying credits takes a real card payment through Stripe, and the credits are added as soon as Stripe confirms it.
 
@@ -60,7 +56,7 @@ Initial AI also works as a custom connector in the Claude desktop app. The same 
 
    > Use the phoenix whoami tool and show my account id and balance.
 
-   If your balance is zero, send the account id to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
+   If your balance is zero, send the email address you signed in with to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
 
 Each app you connect from is its own connection, on the same account and balance. Your monthly cap ($50 to start) counts everything you start, from every app; each connection also stops at its own $50 a month, so one leaked app can't use up your month. On a Claude Team or Enterprise plan, an owner may need to allow custom connectors first.
 
@@ -75,7 +71,7 @@ Initial AI also works as a custom connector in Grok.
 
    > Use the phoenix whoami tool and show my account id and balance.
 
-   If your balance is zero, send the account id to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
+   If your balance is zero, send the email address you signed in with to the Initial AI team member who invited you, as in "3. Get your beta credits" above.
 
 On Grok Business or Enterprise, a team admin must add the connector before members can use it.
 
