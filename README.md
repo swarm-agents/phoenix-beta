@@ -311,6 +311,7 @@ The old address, phoenix.swarm.app, forwards there, links included. Sign in once
 - **Dark mode and phone.** The web app follows your device's light or dark setting, and works on a phone, where the Proof and Comments panels open from the bottom of the screen.
 - **When Initial AI is updated.** If a new version comes out while the page is open, a quiet line reads **Initial AI was updated · Reload**. Nothing reloads by itself, so a half-typed prompt is never lost; choose **Reload** when you're ready.
 - **Send feedback.** Open the account menu (your name at the bottom of the side bar) and choose **Send feedback**. Write what you noticed or what would help; you can add one screenshot or file, an image (PNG, JPEG or WebP) or a PDF, up to 10 MB. It goes to the Initial AI team with your email, the page you are on, your workspace and the app version. Your threads aren't included. If you close the form before sending, your text and file are kept until you reload the page.
+- **Help menu.** The account menu has a **Help** group: **Send feedback**, **Usage** (opens Usage in Settings), **What's new**, **Take the tour** and **Legal** (Terms, Privacy Policy and Imprint, each opening in a new tab). On a phone the menu slides up from the bottom, and Legal opens inside it, with **Back**.
 
 The web app is its own connection, on the same account, balance and monthly cap.
 
