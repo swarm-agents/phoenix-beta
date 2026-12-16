@@ -335,7 +335,7 @@ The web app is its own connection, on the same account, balance and monthly cap.
 - A run that fails to start costs nothing. A run that stops early is charged only what it spent.
 - We keep your questions, reports, sources, chat threads and spend for the duration of the beta. Only the Initial AI team can read them.
 - To close your account, or to ask for a copy of your data, email info@initialai.app from the address you sign in with. During the beta we do both by hand; exports are sent once available.
-- Closing starts a 14-day wait. Your account is suspended, and you can still sign in, but only to fetch your export. Signing in does not cancel the closure; to cancel, email us.
+- Closing starts a 14-day wait. Your account is suspended, and you can still sign in, but only to fetch your export. Signing in does not cancel the closure; to cancel, email us. You can still sign out from the closing page, for example to switch to another account.
 - On day 15 we delete your chats, files, research questions, reports and sources, your settings and your connected Drive access, and we remove your name, email and sign-in. Threads you shared are deleted for the people you shared them with too. Anything you wrote in someone else's thread stays there, shown as "Former member".
 - We keep payment and usage records (amounts, models, dates, invoices) without your name, as billing records. Any credit left is written off: the $20 beta credit is forfeited, and credit you bought can be refunded if you ask before day 15. Files already saved to your Google Drive, and assistants you connected, are not reached. Backups age out on their own schedule.
 - The $20 beta credit is free, has no cash value and expires when the beta ends.
