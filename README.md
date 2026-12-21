@@ -11,7 +11,7 @@ You need Claude Code installed and signed in (or the Claude desktop app, or a Gr
 In a terminal, run:
 
 ```
-claude mcp add --transport http phoenix https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp
+claude mcp add --transport http phoenix https://prompt.initialai.app/mcp
 ```
 
 ## 2. Sign in
@@ -50,7 +50,7 @@ A run takes about 15 to 25 minutes. Ask Claude to check on it every few minutes,
 Initial AI also works as a custom connector in the Claude desktop app. The same steps work on claude.ai in a browser.
 
 1. Open the connector settings and choose **Add custom connector**.
-2. Enter a name, such as `phoenix`, and the MCP server URL: `https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp`. Choose **Continue**.
+2. Enter a name, such as `phoenix`, and the MCP server URL: `https://prompt.initialai.app/mcp`. Choose **Continue**.
 3. The Initial AI sign-in page opens. If you already use Initial AI from Claude Code or Grok, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance.
 4. In a new chat, ask Claude:
 
@@ -65,7 +65,7 @@ Each app you connect from is its own connection, on the same account and balance
 Initial AI also works as a custom connector in Grok.
 
 1. Go to grok.com/connectors, choose **New Connector**, then **Custom**.
-2. Enter the connector address: `https://phoenix-staging-gzuqcv2lrq-ey.a.run.app/mcp`
+2. Enter the connector address: `https://prompt.initialai.app/mcp`
 3. Grok opens the Initial AI sign-in page. If you already use Initial AI from Claude Code, sign in with the same login: your credits belong to that login, and a different one starts a new account with a zero balance. New to Initial AI? Sign in with any of the options and keep using that one.
 4. Ask Grok:
 
@@ -268,9 +268,7 @@ You can save a thread as a file to keep or share outside Initial AI. In the web 
 
 ## Using Initial AI in your browser
 
-Initial AI also has a web app for chat: https://staging.initialai.app/app/
-
-The old address, phoenix.swarm.app, forwards there, links included. Sign in once more on the new address; your threads, balance and settings are as you left them.
+Initial AI also has a web app for chat: https://prompt.initialai.app/app/
 
 - **Sign in.** On a computer the sign-in page has a dark panel with the Initial AI wordmark, the line "Use every AI. Depend on none." and three short rows (any model, your data, trace) beside the form; on a phone it shows the `>_` mark and "initial". Choose **Continue**, then sign in with Google or with a six-digit code sent to your email. Use the same email address as the account you use for the connector: a sign-in belongs to the email address, not the method, so Google and an emailed code reach the same login and you see the same balance. A different address starts a new one with a zero balance. You stay signed in when you reload the page, open a link to a thread, or come back from paying. You're signed out after 12 hours without using the web app, after 7 days in any case, or when you choose **Sign out** in the side bar.
 - **The tab icon.** The browser tab shows a `>_`. While a reply is being written it becomes a `>` with a small spinner. If a reply finishes while you are on another tab, the `>_` blinks and the tab's title starts with (•) until you come back to it. If your system is set to reduce motion, the spinner and the blinking stop: you see a still `>\` while a reply is written, and a still `>_` with the (•) when one is waiting. The icon follows your system's light or dark setting: in dark mode it is a dark tile with a light `>` and an orange cursor.
